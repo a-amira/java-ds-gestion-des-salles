@@ -1,0 +1,119 @@
+2026-11-27 12:00:12 | SERVEUR | DEMARRAGE | Ecoute sur le port 5000
+2026-11-27 12:02:35 | /127.0.0.1:65436 | CONNEXION | Client connecte
+2026-11-27 12:02:35 | admin@ensa.ma | LOGIN | SUCCES
+2026-11-27 12:02:36 | admin@ensa.ma | STATISTICS | SUCCES
+2026-11-27 12:02:44 | admin@ensa.ma | LIST_RESERVATIONS | SUCCES
+2026-11-27 12:02:46 | admin@ensa.ma | LIST_SALLES | SUCCES
+2026-11-27 12:02:48 | admin@ensa.ma | STATISTICS | SUCCES
+2026-11-27 12:02:49 | admin@ensa.ma | LIST_RESERVATIONS | SUCCES
+2026-11-27 12:02:50 | admin@ensa.ma | LIST_SALLES | SUCCES
+2026-11-27 12:03:11 | admin@ensa.ma | UPDATE_SALLE | SUCCES
+2026-11-27 12:03:11 | admin@ensa.ma | LIST_SALLES | SUCCES
+2026-11-27 12:03:26 | admin@ensa.ma | UPDATE_SALLE | SUCCES
+2026-11-27 12:03:26 | admin@ensa.ma | LIST_SALLES | SUCCES
+2026-11-27 12:03:35 | admin@ensa.ma | UPDATE_SALLE | SUCCES
+2026-11-27 12:03:35 | admin@ensa.ma | LIST_SALLES | SUCCES
+2026-11-27 12:03:46 | admin@ensa.ma | UPDATE_SALLE | SUCCES
+2026-11-27 12:03:46 | admin@ensa.ma | LIST_SALLES | SUCCES
+2026-11-27 12:04:15 | admin@ensa.ma | UPDATE_SALLE | SUCCES
+2026-11-27 12:04:15 | admin@ensa.ma | LIST_SALLES | SUCCES
+2026-11-27 12:04:27 | admin@ensa.ma | UPDATE_SALLE | SUCCES
+2026-11-27 12:04:27 | admin@ensa.ma | LIST_SALLES | SUCCES
+2026-11-27 12:04:35 | admin@ensa.ma | UPDATE_SALLE | SUCCES
+2026-11-27 12:04:35 | admin@ensa.ma | LIST_SALLES | SUCCES
+2026-11-27 12:04:38 | admin@ensa.ma | LIST_SALLES | SUCCES
+2026-11-27 12:04:39 | admin@ensa.ma | LIST_SALLES | SUCCES
+2026-11-27 12:04:41 | admin@ensa.ma | LIST_RESERVATIONS | SUCCES
+2026-11-27 12:04:44 | admin@ensa.ma | STATISTICS | SUCCES
+2026-11-27 12:05:12 | admin@ensa.ma | LIST_RESERVATIONS | SUCCES
+2026-11-27 12:05:14 | admin@ensa.ma | LIST_SALLES | SUCCES
+2026-11-27 12:05:29 | admin@ensa.ma | LOGOUT | SUCCES
+2026-11-27 12:05:29 | admin@ensa.ma | FIN_SESSION | Thread client termine
+2026-11-27 12:05:41 | /127.0.0.1:60033 | CONNEXION | Client connecte
+2026-11-27 12:05:41 | amira@ensa.ma | LOGIN | SUCCES
+2026-11-27 12:05:42 | amira@ensa.ma | STATISTICS | SUCCES
+2026-11-27 12:05:48 | amira@ensa.ma | LIST_RESERVATIONS | SUCCES
+2026-11-27 12:06:01 | amira@ensa.ma | LIST_SALLES | SUCCES
+2026-11-27 12:06:20 | amira@ensa.ma | ADD_RESERVATION | SUCCES
+2026-11-27 12:06:21 | amira@ensa.ma | LIST_RESERVATIONS | SUCCES
+2026-11-27 12:06:32 | amira@ensa.ma | LOGOUT | SUCCES
+2026-11-27 12:06:32 | amira@ensa.ma | FIN_SESSION | Thread client termine
+2026-11-27 12:28:58 | /127.0.0.1:58368 | CONNEXION | Client connecte
+2026-11-27 12:28:58 | admin@ensa.ma | LOGIN | ECHEC - Email ou mot de passe incorrect
+2026-11-27 12:28:58 | anonyme | LOGOUT | SUCCES
+2026-11-27 12:28:58 | /127.0.0.1:58368 | FIN_SESSION | Thread client termine
+2026-11-27 12:29:26 | /127.0.0.1:58372 | CONNEXION | Client connecte
+2026-11-27 12:29:26 | admin@ensa.ma | LOGIN | SUCCES
+2026-11-27 12:29:26 | admin@ensa.ma | STATISTICS | SUCCES
+2026-11-27 12:30:12 | admin@ensa.ma | LIST_RESERVATIONS | SUCCES
+2026-11-27 12:30:15 | admin@ensa.ma | SEARCH_RESERVATIONS | SUCCES
+2026-11-27 12:30:16 | admin@ensa.ma | SEARCH_RESERVATIONS | SUCCES
+2026-11-27 12:30:24 | admin@ensa.ma | LIST_RESERVATIONS | SUCCES
+2026-11-27 12:30:41 | admin@ensa.ma | SEARCH_RESERVATIONS | SUCCES
+2026-11-27 12:30:44 | admin@ensa.ma | LIST_RESERVATIONS | SUCCES
+2026-11-27 12:30:51 | admin@ensa.ma | SEARCH_RESERVATIONS | SUCCES
+2026-11-27 12:30:54 | admin@ensa.ma | SEARCH_RESERVATIONS | SUCCES
+2026-11-27 12:30:55 | admin@ensa.ma | SEARCH_RESERVATIONS | SUCCES
+2026-11-27 12:31:01 | admin@ensa.ma | SEARCH_RESERVATIONS | SUCCES
+2026-11-27 12:31:09 | admin@ensa.ma | LIST_RESERVATIONS | SUCCES
+2026-11-27 12:31:30 | admin@ensa.ma | STATISTICS | SUCCES
+2026-11-27 12:31:35 | admin@ensa.ma | LIST_RESERVATIONS | SUCCES
+2026-11-27 12:31:41 | admin@ensa.ma | LIST_SALLES | SUCCES
+2026-11-27 12:32:06 | admin@ensa.ma | ADD_RESERVATION | SUCCES
+2026-11-27 12:32:07 | admin@ensa.ma | LIST_RESERVATIONS | SUCCES
+2026-11-27 12:32:08 | admin@ensa.ma | STATISTICS | SUCCES
+2026-11-27 12:32:10 | admin@ensa.ma | LIST_RESERVATIONS | SUCCES
+2026-11-27 12:32:17 | admin@ensa.ma | CANCEL_RESERVATION | SUCCES
+2026-11-27 12:32:17 | admin@ensa.ma | LIST_RESERVATIONS | SUCCES
+2026-11-27 12:32:18 | admin@ensa.ma | STATISTICS | SUCCES
+2026-11-27 12:32:36 | admin@ensa.ma | LIST_SALLES | SUCCES
+2026-11-27 12:32:44 | admin@ensa.ma | STATISTICS | SUCCES
+2026-11-27 12:33:19 | admin@ensa.ma | DECONNEXION | Connexion fermee
+2026-11-27 12:33:19 | admin@ensa.ma | FIN_SESSION | Thread client termine
+2026-11-27 12:34:23 | /127.0.0.1:56277 | CONNEXION | Client connecte
+2026-11-27 12:34:23 | amira@ensa.ma | LOGIN | SUCCES
+2026-11-27 12:34:23 | amira@ensa.ma | STATISTICS | SUCCES
+2026-11-27 12:34:46 | amira@ensa.ma | DECONNEXION | Connexion fermee
+2026-11-27 12:34:46 | amira@ensa.ma | FIN_SESSION | Thread client termine
+2026-11-27 12:38:02 | /127.0.0.1:49672 | CONNEXION | Client connecte
+2026-11-27 12:38:02 | amira@ensa.ma | LOGIN | ECHEC - Email ou mot de passe incorrect
+2026-11-27 12:38:02 | anonyme | LOGOUT | SUCCES
+2026-11-27 12:38:02 | /127.0.0.1:49672 | FIN_SESSION | Thread client termine
+2026-11-27 12:38:04 | /127.0.0.1:49674 | CONNEXION | Client connecte
+2026-11-27 12:38:04 | amira@ensa.ma | LOGIN | SUCCES
+2026-11-27 12:38:04 | amira@ensa.ma | STATISTICS | SUCCES
+2026-11-27 12:38:21 | /127.0.0.1:49678 | CONNEXION | Client connecte
+2026-11-27 12:38:21 | salma@ensa.ma | LOGIN | SUCCES
+2026-11-27 12:38:21 | salma@ensa.ma | STATISTICS | SUCCES
+2026-11-27 12:40:06 | salma@ensa.ma | LIST_RESERVATIONS | SUCCES
+2026-11-27 12:40:10 | salma@ensa.ma | LIST_SALLES | SUCCES
+2026-11-27 12:40:21 | amira@ensa.ma | LIST_RESERVATIONS | SUCCES
+2026-11-27 12:40:39 | salma@ensa.ma | ADD_RESERVATION | SUCCES
+2026-11-27 12:40:44 | salma@ensa.ma | LIST_RESERVATIONS | SUCCES
+2026-11-27 12:40:52 | salma@ensa.ma | LIST_SALLES | SUCCES
+2026-11-27 12:40:58 | salma@ensa.ma | UPDATE_RESERVATION | SUCCES
+2026-11-27 12:40:59 | salma@ensa.ma | LIST_RESERVATIONS | SUCCES
+2026-11-27 12:41:13 | salma@ensa.ma | LIST_SALLES | SUCCES
+2026-11-27 12:41:23 | salma@ensa.ma | UPDATE_RESERVATION | SUCCES
+2026-11-27 12:41:25 | salma@ensa.ma | LIST_RESERVATIONS | SUCCES
+2026-11-27 12:41:43 | salma@ensa.ma | LIST_SALLES | SUCCES
+2026-11-27 12:41:54 | salma@ensa.ma | UPDATE_RESERVATION | SUCCES
+2026-11-27 12:41:55 | salma@ensa.ma | LIST_RESERVATIONS | SUCCES
+2026-11-27 12:42:05 | salma@ensa.ma | LIST_SALLES | SUCCES
+2026-11-27 12:42:13 | salma@ensa.ma | UPDATE_RESERVATION | ECHEC - Salle indisponible : une reservation existe deja sur ce creneau horaire
+2026-11-27 12:42:18 | salma@ensa.ma | LOGOUT | SUCCES
+2026-11-27 12:42:18 | salma@ensa.ma | FIN_SESSION | Thread client termine
+2026-11-27 12:42:20 | amira@ensa.ma | LOGOUT | SUCCES
+2026-11-27 12:42:20 | amira@ensa.ma | FIN_SESSION | Thread client termine
+2026-11-27 12:42:51 | /127.0.0.1:57153 | CONNEXION | Client connecte
+2026-11-27 12:42:51 | admin@ensa.ma | LOGIN | SUCCES
+2026-11-27 12:42:51 | admin@ensa.ma | STATISTICS | SUCCES
+2026-11-27 12:42:59 | admin@ensa.ma | LIST_RESERVATIONS | SUCCES
+2026-11-27 12:43:50 | admin@ensa.ma | LIST_RESERVATIONS | SUCCES
+2026-11-27 12:44:14 | admin@ensa.ma | LOGOUT | SUCCES
+2026-11-27 12:44:14 | admin@ensa.ma | FIN_SESSION | Thread client termine
+2026-11-27 12:54:28 | /127.0.0.1:53345 | CONNEXION | Client connecte
+2026-11-27 12:54:28 | admin@ensa.ma | LOGIN | SUCCES
+2026-11-27 12:54:29 | admin@ensa.ma | STATISTICS | SUCCES
+2026-11-27 12:54:44 | admin@ensa.ma | LOGOUT | SUCCES
+2026-11-27 12:54:44 | admin@ensa.ma | FIN_SESSION | Thread client termine

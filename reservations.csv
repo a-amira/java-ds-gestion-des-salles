@@ -1,0 +1,7 @@
+﻿id;utilisateur;salle;date;heureDebut;heureFin;motif;statut
+3;Amira;Amphi B;2026-11-29;10:00;11:30;Reunion de projet;ANNULEE
+1;Amira;Salle 1;2026-11-28;09:00;11:00;Cours de Java avancee;ANNULEE
+4;Amira;Salle 2;2026-11-28;09:00;10:00;Club;CONFIRMEE
+5;Administrateur;Amphi A;2026-11-28;09:00;10:00;Forum;CONFIRMEE
+6;Salma;Salle 2;2026-11-28;10:00;11:30;DS;CONFIRMEE
+2;Salma;Atelier 5;2026-11-28;14:00;16:00;Travaux pratiques JDBC;CONFIRMEE

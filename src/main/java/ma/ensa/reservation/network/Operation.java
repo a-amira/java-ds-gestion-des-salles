@@ -1,0 +1,17 @@
+package ma.ensa.reservation.network;
+
+public enum Operation {
+    LOGIN,
+    LOGOUT,
+    LIST_SALLES,
+    LIST_RESERVATIONS,
+    SEARCH_RESERVATIONS,
+    ADD_RESERVATION,
+    UPDATE_RESERVATION,
+    CANCEL_RESERVATION,
+    DELETE_RESERVATION,
+    STATISTICS,
+    ADD_SALLE,
+    UPDATE_SALLE,
+    DELETE_SALLE
+}

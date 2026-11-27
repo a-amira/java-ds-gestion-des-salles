@@ -1,0 +1,34 @@
+SYSTEME DE GESTION DE RESERVATIONS DE SALLES
+
+1. PRESENTATION
+Application client-serveur en Java (Swing, Sockets TCP, JDBC MariaDB) pour la
+gestion des reservations de salles avec gestion des roles (ADMIN / USER),
+controle des conflits horaires via triggers SQL, journalisation et sauvegarde.
+
+2. COMPILATION ET EXECUTION
+Lancer les scripts suivants dans l'ordre depuis la racine du projet :
+1) compile.bat      compile les sources dans le dossier out\
+2) run-server.bat   demarre le serveur sur le port 5000 (laisser ouvert)
+3) run-client.bat   ouvre l'interface client (plusieurs instances possibles)
+4) run-tests.bat    lance les tests automatises (XAMPP demarre requis)
+
+3. COMPTES DE TEST
+ADMIN : admin@ensa.ma / Admin@2026
+USER  : amira@ensa.ma / Amira@2026
+USER  : salma@ensa.ma / Salma@2026
+Les mots de passe sont stockes sous forme de hachage SHA-256 en base.
+
+4. FONCTIONNALITES PRINCIPALES
+- Authentification et tableau de bord statistique.
+- Gestion des reservations (ajout, modification, annulation, recherche) avec
+  blocage des chevauchements horaires en base.
+- Gestion des salles reservee au profil ADMIN.
+- Menu Fichier : export CSV, sauvegarde et lecture binaire (serialisation Java).
+- Journal logs.txt genere cote serveur et appels reseau non bloquants (SwingWorker).
+
+5. CONFIGURATION (config.properties)
+db.url=jdbc:mariadb://localhost:3306/ReservationDB
+db.user=root
+db.password=
+server.host=localhost
+server.port=5000

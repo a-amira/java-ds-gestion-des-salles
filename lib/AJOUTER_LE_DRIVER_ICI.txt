@@ -1,0 +1,2 @@
+Placer ici le fichier mariadb-java-client-3.4.1.jar (driver JDBC compatible avec XAMPP / MariaDB).
+Telechargement : Maven Central, groupe org.mariadb.jdbc, artefact mariadb-java-client, version 3.4.1.
